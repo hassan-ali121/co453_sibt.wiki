@@ -58,14 +58,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace this example console screen shot*    
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+![BMI Calculator](https://user-images.githubusercontent.com/110232196/223134344-9f54e7ac-b07d-43c0-8933-7adea15370cf.png)    
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
 
 <img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+  
     
 ### BMI Chart Used
 
@@ -74,16 +73,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17.23  |  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.83 |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement, Extension or limitation:*I am not able to connect to the web*
+2. Improvement, Extension or limitation:*I can add more unit to convert to different ones*
