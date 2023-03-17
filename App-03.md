@@ -42,6 +42,3 @@ The first version of this application will allow a tutor to enter a single mark 
 *The student should add five limitations or useful extensions that could be added to the application*
 1. This app is limited to calculate grades. and can be improved to add different functions like to find average value, minimum value etc.
 2. I was unable to connect it to the web page. 
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
