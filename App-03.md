@@ -25,22 +25,23 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+<img width="771" alt="Screenshot 2023-03-17 at 12 29 09" src="https://user-images.githubusercontent.com/110232196/225905387-ed56b9d1-fcd5-4363-a3c3-52994b7a1d74.png">
 ### UML: Class Diagram 
-*to be inserted by the student*
+<img width="771" alt="Screenshot 2023-03-17 at 12 21 58" src="https://user-images.githubusercontent.com/110232196/225905302-6eade9f8-0f77-4315-938e-592854fed620.png">
 ## Testing
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+<img width="1079" alt="Screenshot 2023-03-17 at 11 40 22" src="https://user-images.githubusercontent.com/110232196/225905619-153aecc0-54c8-489f-ac76-6546a84cf944.png">
+
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+1. This app is limited to calculate grades. and can be improved to add different functions like to find average value, minimum value etc.
+2. I was unable to connect it to the web page. 
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
