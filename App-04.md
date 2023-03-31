@@ -43,14 +43,13 @@ The user can:-
 ## Testing
 *Just add a screen shot of the 9 features listed*
 
-### Black Box Testing
-*NONE*
+<img width="651" alt="Screenshot 2023-03-29 at 16 11 58" src="https://user-images.githubusercontent.com/110232196/229123193-a1c92bfb-453d-4ccc-9a9b-f741550d6e07.png">
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. unable to add unit test 
+2. This app only allow user to add the message manually.
+3. This app  allow user see all the posts
+
 
