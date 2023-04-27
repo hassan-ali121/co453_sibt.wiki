@@ -1,4 +1,4 @@
-# App05: Coin Chase Game
+# App05: Space Shooter
 ## Description
 Space shooter Game.
 First, we will set the Menu Screen.
